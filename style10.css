@@ -1,0 +1,20 @@
+.myButtons{
+    display: flex;
+    font-size: 3rem;
+    padding: 10px 15px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+}
+.enabled{
+    background-color: aquamarine;
+    color: black;
+}
+.hover{
+    background-color: hsla(28, 80%, 46%, 0.845);
+}
+.disabled{
+    background-color: lightgray;
+    font-weight: bold;
+    color: black;
+}

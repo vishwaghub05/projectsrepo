@@ -1,0 +1,35 @@
+#container{
+    font-family: 'Times New Roman';
+    font-weight: bold;
+    text-align: center;
+    font-size: 1.5rem;
+
+}
+button{
+    border-radius: 10px;
+    border: none;
+    padding: 10px 15px;
+    font-size: 1rem;
+    background-color: darkkhaki;
+    color: hsla(310, 96%, 47%, 0.73);
+    cursor: pointer;
+}
+button:hover{
+    background-color: hsl(56, 10%, 66%);
+}
+button:active{
+    background-color: hsl(56, 95%, 48%);
+}
+input{
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+    width: 150px;
+}
+#diceResult{
+    margin: 10px;
+}
+#diceImages img{
+    width: 200px;
+    margin: 10px;
+}

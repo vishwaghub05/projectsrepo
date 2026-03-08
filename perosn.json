@@ -1,0 +1,6 @@
+{
+    "name": "Walter White",
+    "age": 52, 
+    "isEmployed": true,
+    "hobbies":["Meth Cooking", "professor","Husband","DangerMan"]
+}
